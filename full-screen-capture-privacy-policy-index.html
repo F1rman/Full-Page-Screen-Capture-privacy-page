@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy | Full Screen Capture</title>
+  <meta name="description" content="Privacy Policy for the Full Screen Capture Chrome extension." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --line: rgba(255, 255, 255, 0.12);
+      --accent: #f97316;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(249, 115, 22, 0.18), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.15), transparent 40%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .page {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.86);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+      backdrop-filter: blur(16px);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+
+    .subtitle {
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .section {
+      border-top: 1px solid var(--line);
+      padding-top: 22px;
+      margin-top: 22px;
+    }
+
+    .footer {
+      margin-top: 34px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 28px 0;
+      }
+
+      .card {
+        padding: 24px;
+        border-radius: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <div class="badge">
+        <span class="dot"></span>
+        Chrome Extension Privacy Policy
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        Full Screen Capture — capture a full-page screenshot and download it as a PNG image.
+      </p>
+
+      <p>
+        This Privacy Policy explains how the <strong>Full Screen Capture</strong> Chrome extension handles user data.
+        The extension is designed to perform one simple function: capture the current web page as a full-page screenshot
+        and download it locally as a PNG file.
+      </p>
+
+      <div class="section">
+        <h2>Data Collection</h2>
+        <p>
+          <strong>Full Screen Capture does not collect, store, sell, or share any personal data.</strong>
+        </p>
+        <p>The extension does not collect:</p>
+        <ul>
+          <li>personal information;</li>
+          <li>browsing history;</li>
+          <li>website content;</li>
+          <li>screenshots;</li>
+          <li>cookies;</li>
+          <li>login credentials;</li>
+          <li>analytics or tracking data.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Screenshot Processing</h2>
+        <p>
+          Screenshots are generated locally in the browser and downloaded directly to the user's device as PNG files.
+          Captured screenshots are not uploaded to any server and are not transmitted to the developer or any third party.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Permissions</h2>
+        <p>The extension may request the following Chrome permissions only to provide its core screenshot functionality:</p>
+        <ul>
+          <li>
+            <strong>activeTab</strong> — used after the user clicks the extension icon to access the current tab for screenshot capture.
+          </li>
+          <li>
+            <strong>tabs</strong> — used to identify the active tab and basic tab information required for the capture process.
+          </li>
+          <li>
+            <strong>scripting</strong> — used only to support the screenshot capture process on the current page.
+          </li>
+          <li>
+            <strong>downloads</strong> — used to save the generated PNG screenshot to the user's device.
+          </li>
+          <li>
+            <strong>host permissions</strong> — used so the extension can capture pages selected by the user.
+          </li>
+          <li>
+            <strong>offscreen</strong> — used to process screenshot data in the background without interrupting the user.
+          </li>
+        </ul>
+        <p>
+          These permissions are used only when the user actively starts the screenshot capture by clicking the extension icon.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Remote Code</h2>
+        <p>
+          The extension does not use remote code. All JavaScript, HTML, CSS, and assets are packaged inside the extension.
+          No external scripts, CDN files, or dynamically loaded remote modules are used.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Third-Party Sharing</h2>
+        <p>
+          Full Screen Capture does not share any user data with third parties. The extension does not use advertising,
+          analytics, tracking pixels, or third-party data processors.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Data Security</h2>
+        <p>
+          Since the extension does not collect or transmit user data, no user data is stored on external servers.
+          Screenshot files remain on the user's device after download.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Changes to This Policy</h2>
+        <p>
+          This Privacy Policy may be updated from time to time. Any changes will be reflected on this page with an updated date.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Contact</h2>
+        <p>
+          If you have any questions about this Privacy Policy, you can contact the developer at:
+          <a href="mailto:ihorkharchyshyn@gmail.com">ihorkharchyshyn@gmail.com</a>
+        </p>
+      </div>
+
+      <p class="footer">
+        Last updated: July 3, 2026
+      </p>
+    </article>
+  </main>
+</body>
+</html>
