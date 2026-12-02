@@ -141,65 +141,84 @@
 
       <h1>Privacy Policy</h1>
       <p class="subtitle">
-        Full Screen Capture — capture a full-page screenshot and download it as a PNG image.
+        Scrolling Screenshot – Full Screen Capture for Chrome
       </p>
 
       <p>
-        This Privacy Policy explains how the <strong>Full Screen Capture</strong> Chrome extension handles user data.
-        The extension is designed to perform one simple function: capture the current web page as a full-page screenshot
-        and download it locally as a PNG file.
+        Use the extension to save a full webpage, a range you mark, or a scrollable section.
+        It processes the screenshot in Chrome and saves the result to your device as PNG, JPEG, or WebP.
       </p>
-
-      <div class="section">
-        <h2>Data Collection</h2>
-        <p>
-          <strong>Full Screen Capture does not collect, store, sell, or share any personal data.</strong>
-        </p>
-        <p>The extension does not collect:</p>
-        <ul>
-          <li>personal information;</li>
-          <li>browsing history;</li>
-          <li>website content;</li>
-          <li>screenshots;</li>
-          <li>cookies;</li>
-          <li>login credentials;</li>
-          <li>analytics or tracking data.</li>
-        </ul>
-      </div>
 
       <div class="section">
         <h2>Screenshot Processing</h2>
         <p>
-          Screenshots are generated locally in the browser and downloaded directly to the user's device as PNG files.
-          Captured screenshots are not uploaded to any server and are not transmitted to the developer or any third party.
+          When you start a capture, the extension temporarily reads the selected page’s layout and visible
+          content. It combines and encodes the image locally, then releases the temporary image data.
+          Chrome saves the screenshot in your Downloads folder or the subfolder you selected.
+          Large captures may be saved in parts. If you use a filename template with the page title
+          or domain, that information appears in the local filename.
+        </p>
+        <p>
+          <strong>Captured screenshots and webpage content are never uploaded to the developer or any third party by the extension.</strong>
+          The extension does not collect browsing history, cookies or login credentials, run advertising
+          or analytics, or sell personal information.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Local Settings</h2>
+        <p>
+          Chrome’s local extension storage keeps your image format, quality, download subfolder
+          and filename template. It also keeps a successful-capture count and the state of the optional
+          review prompt, including when the prompt may appear again. These settings stay in this
+          browser. Screenshot images and visited URLs are not saved in this settings storage.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Optional Support Email</h2>
+        <p>
+          Selecting “Contact support” in the capture result opens an editable email draft in your mail
+          application, addressed to <a href="mailto:ihorkharchyshyn@gmail.com">ihorkharchyshyn@gmail.com</a>.
+          The draft includes the full address of the captured page, including any path, query or fragment.
+          For a local file, this can include its file path. It also includes the device type
+          (computer or mobile), operating system, browser name and major version reported by your browser.
+        </p>
+        <p>
+          You can remove any of these details, add your own description, or discard the draft.
+          The extension does not attach the screenshot or send the message automatically.
+          If you send the email, your mail provider handles delivery, and the developer receives
+          your email address and the information you chose to share to respond to your request.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Limited Use</h2>
+        <p>
+          Our use of information obtained through Chrome APIs complies with the Chrome Web Store
+          User Data Policy, including its <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>.
+          We use that information to provide the screenshot features described here and to respond
+          to support requests you choose to send. We do not sell it, use it for advertising,
+          or use it to assess creditworthiness.
         </p>
       </div>
 
       <div class="section">
         <h2>Permissions</h2>
-        <p>The extension may request the following Chrome permissions only to provide its core screenshot functionality:</p>
+        <p>The extension uses the following Chrome permissions.</p>
         <ul>
-          <li>
-            <strong>activeTab</strong> — used after the user clicks the extension icon to access the current tab for screenshot capture.
-          </li>
-          <li>
-            <strong>tabs</strong> — used to identify the active tab and basic tab information required for the capture process.
-          </li>
-          <li>
-            <strong>scripting</strong> — used only to support the screenshot capture process on the current page.
-          </li>
-          <li>
-            <strong>downloads</strong> — used to save the generated PNG screenshot to the user's device.
-          </li>
-          <li>
-            <strong>host permissions</strong> — used so the extension can capture pages selected by the user.
-          </li>
-          <li>
-            <strong>offscreen</strong> — used to process screenshot data in the background without interrupting the user.
-          </li>
+          <li><strong>activeTab</strong> grants temporary access to the tab where you start a capture or open the range picker.</li>
+          <li><strong>scripting</strong> runs the packaged controls that measure the page, let you pick the content, and restore the scroll position after capture.</li>
+          <li><strong>offscreen</strong> assembles captured frames and encodes the selected image format locally.</li>
+          <li><strong>downloads</strong> saves the image files and checks that their downloads complete.</li>
+          <li><strong>notifications</strong> explains a capture error if Chrome cannot open the extension’s error window.</li>
+          <li><strong>storage</strong> saves your preferences and the review prompt state in this browser.</li>
+          <li><strong>debugger</strong> temporarily uses Chrome’s DevTools capture commands to measure a page and capture content beyond its visible viewport.</li>
+          <li><strong>contextMenus</strong> adds “Capture a range” to Chrome’s right-click menu on supported pages.</li>
         </ul>
         <p>
-          These permissions are used only when the user actively starts the screenshot capture by clicking the extension icon.
+          You can start a capture or open the range picker with the toolbar icon, a keyboard shortcut
+          or the right-click menu. The extension does not request ongoing access to all websites.
         </p>
       </div>
 
@@ -212,18 +231,23 @@
       </div>
 
       <div class="section">
-        <h2>Third-Party Sharing</h2>
+        <h2>Optional Review and Donation Links</h2>
         <p>
-          Full Screen Capture does not share any user data with third parties. The extension does not use advertising,
-          analytics, tracking pixels, or third-party data processors.
+          The review button opens the Chrome Web Store. “Buy me a coffee” opens an optional Stripe
+          payment page in a separate tab. Using either link is your choice. The extension sends
+          neither your screenshot nor the address of the captured page with these links.
+          Any review or payment information you submit on those sites is handled under their
+          respective privacy policies. The extension does not receive or store payment details.
         </p>
       </div>
 
       <div class="section">
         <h2>Data Security</h2>
         <p>
-          Since the extension does not collect or transmit user data, no user data is stored on external servers.
-          Screenshot files remain on the user's device after download.
+          The extension does not maintain a server for screenshots, tracking or analytics.
+          Screenshot files remain on your device after download. You can delete them through your
+          file manager. Removing the extension clears its local settings from Chrome and leaves
+          your downloaded files in place.
         </p>
       </div>
 
@@ -243,7 +267,7 @@
       </div>
 
       <p class="footer">
-        Last updated: July 3, 2026
+        First published July 3, 2026. Last updated December 3, 2026.
       </p>
     </article>
   </main>
